@@ -373,6 +373,14 @@ Pour toute question ou assistance technique.
 **Licence** : Usage interne Ayi NEDJIMI Consultants
 
 
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
+
 ---
 
 <div align="center">
